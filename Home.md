@@ -1,3 +1,2 @@
 Welcome to the ria-ben.github.io wiki!
-![Screenshot 2023-07-24 at 11 38 37 PM](https://github.com/ria-ben/ria-ben.github.io/assets/129719087/5c9de192-4865-4bd8-bd68-0813f1404096)
-
+<img width="1422" alt="Screenshot 2023-07-31 at 12 19 51 PM" src="https://github.com/ria-ben/ria-ben.github.io/assets/129719087/f424667c-2d26-431b-8b2c-e6e681175196">
